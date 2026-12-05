@@ -125,7 +125,7 @@ flowchart LR
 <table align="center">
   <tr>
     <td>LeetCode Ranking</td>
-    <td id="leetcode-ranking">181903</td>
+    <td id="leetcode-ranking">181989</td>
   </tr>
   <tr>
     <td>LeetCode Problems Solved</td>
